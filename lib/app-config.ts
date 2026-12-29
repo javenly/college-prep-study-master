@@ -1,7 +1,8 @@
 export const APP_CONFIG = {
-  appName: 'College Prep Study Master',
+  appName: 'College Prep VocabMaster',
+  programKey: 'college-prep',
   shortName: 'College Prep',
-  brandName: 'College Prep Study Master',
+  brandName: 'College Prep VocabMaster',
   appId: 'com.javenly.collegeprep',
   port: 3005,
   tagline: 'College Prep · SAT & ACT Vocabulary',

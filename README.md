@@ -1,4 +1,4 @@
-# College Prep Study Master
+# College Prep VocabMaster
 
 Standalone Next.js Node app (Capacitor-ready — `appId: com.javenly.collegeprep`).
 
@@ -17,5 +17,5 @@ npm run start
 
 ## Future Capacitor setup (not added yet)
 When you're ready to wrap this app with Capacitor, use:
-- App name: `College Prep Study Master`
+- App name: `College Prep VocabMaster`
 - App ID: `com.javenly.collegeprep`
